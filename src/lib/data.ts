@@ -80,6 +80,9 @@ export const seedAccounts: Account[] = [
   },
 ];
 
+// Export accounts alias for backward compatibility
+export const accounts = seedAccounts;
+
 // Seed categories data
 export const seedCategories: Category[] = [
   // Income categories
@@ -257,6 +260,9 @@ export const seedTransactions: Transaction[] = [
   },
 ];
 
+// Export transactions alias for backward compatibility
+export const transactions = seedTransactions;
+
 // Seed budgets data
 export const seedBudgets: Budget[] = [
   {
@@ -314,6 +320,9 @@ export const seedBudgets: Budget[] = [
     createdAt: new Date('2024-01-01'),
   },
 ];
+
+// Export budgets alias for backward compatibility
+export const budgets = seedBudgets;
 
 // Chart data for analytics
 export const seedChartData = {
